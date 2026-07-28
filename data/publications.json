@@ -232,17 +232,17 @@
     ]
   },
   {
-    "title": "NWaaS: Nonintrusive Watermarking as a Service for X-to-Image DNN",
-    "displayTitle": "NWaaS: Nonintrusive Watermarking as a Service for X-to-Image DNN",
-    "authors": "Haonan An, Guang Hua, <strong>Yu Guo</strong>, Hangcheng Cao, Susanto Rahardja, Yuguang Fang",
-    "type": "preprint",
+    "title": "NWaaS: A Non-Intrusive and Privacy-Preserving Watermarking-as-a-Service System with Adaptive Resource Scheduling",
+    "displayTitle": "NWaaS: A Non-Intrusive and Privacy-Preserving Watermarking-as-a-Service System with Adaptive Resource Scheduling",
+    "authors": "Haonan An, Qianyao Ren, Guang Hua, Tao Li, <strong>Yu Guo</strong>, Yanan Ma, Hangcheng Cao, Yuguang Fang",
+    "type": "accepted",
     "isFirstAuthor": false,
     "showOnHomepage": false,
     "featuredOrder": 12,
-    "venue": "arxiv",
-    "year": "2025",
+    "venue": "TDSC",
+    "year": "2026",
     "logos": [
-      { "image": "assets/publications/logo/arxiv-logo.svg", "alt": "Venue" },
+      { "image": "assets/publications/logo/Ieee_blue.jpg", "alt": "Venue" },
       { "image": "", "alt": "Method" }
     ],
     "thumbnail": "assets/publications/coauthor/ArXiv2025_NWaaS.jpg",
