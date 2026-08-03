@@ -66,6 +66,14 @@ function renderStaticCategoryBadges() {
             return;
         }
 
+        const parentTagName = node.parentElement && node.parentElement.tagName
+            ? node.parentElement.tagName.toLowerCase()
+            : '';
+        if (parentTagName === 'h3') {
+            tag.style.marginLeft = '0.3rem';
+            tag.style.flexShrink = '0';
+        }
+
         node.replaceWith(tag);
     });
 }
