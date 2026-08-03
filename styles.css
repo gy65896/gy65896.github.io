@@ -294,6 +294,29 @@ details summary {
     color: #ffffff;
 }
 
+.filter-shortcuts-hint {
+    margin: 0.7rem 0 0;
+    color: #64748b;
+    font-size: 0.9rem;
+}
+
+.filter-shortcuts-hint kbd {
+    display: inline-block;
+    min-width: 1.5rem;
+    padding: 0.08rem 0.35rem;
+    margin: 0 0.15rem;
+    border: 1px solid #cbd5e1;
+    border-bottom-width: 2px;
+    border-radius: 0.4rem;
+    background: #ffffff;
+    color: #334155;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.78rem;
+    font-weight: 600;
+    line-height: 1.4;
+    text-align: center;
+}
+
 .empty-state {
     text-align: center;
     color: #64748b;
@@ -409,6 +432,42 @@ details summary {
     flex: 0 1 auto;
 }
 
+.pub-category-tag {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 1.3rem;
+    min-width: 3.15rem;
+    padding: 0 0.7rem;
+    border-radius: 9999px;
+    box-sizing: border-box;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    line-height: 1;
+    vertical-align: middle;
+}
+
+.pub-category-und {
+    color: #0369a1;
+    background: #dbeafe;
+    border-color: rgba(14, 165, 233, 0.42);
+}
+
+.pub-category-gen {
+    color: #6d28d9;
+    background: #ede9fe;
+    border-color: rgba(139, 92, 246, 0.42);
+}
+
+.pub-category-pho {
+    color: #047857;
+    background: #d1fae5;
+    border-color: rgba(16, 185, 129, 0.42);
+}
+
 .pub-line-2 {
     font-size: 0.95rem;
     color: #4b5563;
@@ -433,8 +492,14 @@ details summary {
 .pub-line-4 {
     display: flex;
     flex-wrap: wrap;
+    align-items: center;
     gap: 0.45rem;
     margin-top: 0.45rem;
+}
+
+.pub-line-4 .pub-category-tag {
+    position: relative;
+    top: 1px;
 }
 
 .pub-link-btn {

@@ -1,6 +1,6 @@
 [
   {
-    "title": "Universal Image Restoration via Internalized Chain-of-Thought Reasoning", 
+    "title": "Universal Image Restoration via Internalized Chain-of-Thought Reasoning",
     "displayTitle": "Universal Image Restoration via Internalized Chain-of-Thought Reasoning",
     "authors": "<strong>Yu Guo</strong><sup>&dagger;</sup>, Zhengru Fang<sup>&dagger;</sup>, Shengfeng He, Senkang Hu, Yihang Tao, Phone Lin, Yuguang Fang",
     "type": "preprint",
@@ -10,15 +10,31 @@
     "venue": "arxiv",
     "year": "2026",
     "logos": [
-      { "image": "assets/publications/logo/arxiv-logo.svg", "alt": "Venue" },
-      { "image": "assets/publications/papers/ArXiv2026_CoTIR/cotir.png", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/arxiv-logo.svg",
+        "alt": "Venue"
+      },
+      {
+        "image": "assets/publications/papers/ArXiv2026_CoTIR/cotir.png",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/papers/ArXiv2026_CoTIR/method.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://arxiv.org/abs/2606.17557" },
-      { "text": "Code", "link": "https://github.com/gy65896/CoTIR" },
-      { "text": "Project Page", "link": "https://gy65896.github.io/projects/ArXiv2026_CoTIR" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://arxiv.org/abs/2606.17557"
+      },
+      {
+        "text": "Code",
+        "link": "https://github.com/gy65896/CoTIR"
+      },
+      {
+        "text": "Project Page",
+        "link": "https://gy65896.github.io/projects/ArXiv2026_CoTIR"
+      }
+    ],
+    "category": "pho"
   },
   {
     "title": "Inference-Time Budget Control for LLM Search Agents",
@@ -31,15 +47,31 @@
     "venue": "arxiv",
     "year": "2026",
     "logos": [
-      { "image": "assets/publications/logo/arxiv-logo.svg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/arxiv-logo.svg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/ArXiv2026_VOI.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://arxiv.org/abs/2605.05701" },
-      { "text": "Code", "link": "#" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://arxiv.org/abs/2605.05701"
+      },
+      {
+        "text": "Code",
+        "link": "#"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "und"
   },
   {
     "title": "FRUC: Feedforward Dynamic Scene Reconstruction from Uncalibrated Collaborative Driving Views",
@@ -52,15 +84,31 @@
     "venue": "arxiv",
     "year": "2026",
     "logos": [
-      { "image": "assets/publications/logo/arxiv-logo.svg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/arxiv-logo.svg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/2026_FRUC.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://arxiv.org/abs/2605.29997" },
-      { "text": "Code", "link": "#" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://arxiv.org/abs/2605.29997"
+      },
+      {
+        "text": "Code",
+        "link": "#"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "und"
   },
   {
     "title": "V2XCrafter: Learning to Generate Driving Scene Across Agents",
@@ -73,15 +121,31 @@
     "venue": "arxiv",
     "year": "2026",
     "logos": [
-      { "image": "assets/publications/logo/arxiv-logo.svg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/arxiv-logo.svg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/2026_V2XCrafter.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://arxiv.org/abs/2605.29471" },
-      { "text": "Code", "link": "#" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://arxiv.org/abs/2605.29471"
+      },
+      {
+        "text": "Code",
+        "link": "#"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "gen"
   },
   {
     "title": "CXR-ContraBench: Benchmarking Negated-Option Attraction in Medical VLMs",
@@ -94,15 +158,31 @@
     "venue": "arxiv",
     "year": "2026",
     "logos": [
-      { "image": "assets/publications/logo/arxiv-logo.svg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/arxiv-logo.svg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/ArXiv2026_CXR-ContraBench.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://arxiv.org/abs/2605.05810" },
-      { "text": "Code", "link": "https://github.com/fangzr/cxr-contrabench-code" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://arxiv.org/abs/2605.05810"
+      },
+      {
+        "text": "Code",
+        "link": "https://github.com/fangzr/cxr-contrabench-code"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "und"
   },
   {
     "title": "Agent-centric Visual Reinforcement Learning under Dynamic Perturbations",
@@ -115,15 +195,31 @@
     "venue": "arxiv",
     "year": "2026",
     "logos": [
-      { "image": "assets/publications/logo/arxiv-logo.svg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/arxiv-logo.svg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/ArXiv2026_ACO-MoE.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://arxiv.org/abs/2604.24661" },
-      { "text": "Code", "link": "https://github.com/fangzr/aco-moe-code" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://arxiv.org/abs/2604.24661"
+      },
+      {
+        "text": "Code",
+        "link": "https://github.com/fangzr/aco-moe-code"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "und"
   },
   {
     "title": "Birdcast: Interest-aware BEV Multicasting for Infrastructure-assisted Collaborative Perception",
@@ -136,15 +232,31 @@
     "venue": "arxiv",
     "year": "2026",
     "logos": [
-      { "image": "assets/publications/logo/arxiv-logo.svg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/arxiv-logo.svg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/ArXiv2026_Birdcast.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://arxiv.org/abs/2604.00701" },
-      { "text": "Code", "link": "#" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://arxiv.org/abs/2604.00701"
+      },
+      {
+        "text": "Code",
+        "link": "#"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "und"
   },
   {
     "title": "Optimizing Agentic Reasoning with Retrieval via Synthetic Semantic Information Gain Reward",
@@ -157,15 +269,31 @@
     "venue": "ICML 2026",
     "year": "2026",
     "logos": [
-      { "image": "assets/publications/logo/icml-logo.svg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/icml-logo.svg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/ICML2026_InfoReasoner.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://arxiv.org/abs/2602.00845" },
-      { "text": "Code", "link": "https://github.com/dl-m9/InfoReasoner" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://arxiv.org/abs/2602.00845"
+      },
+      {
+        "text": "Code",
+        "link": "https://github.com/dl-m9/InfoReasoner"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "und"
   },
   {
     "title": "DSP-Reg: Domain-sensitive Parameter Regularization for Robust Domain Generalization",
@@ -178,15 +306,31 @@
     "venue": "arxiv",
     "year": "2026",
     "logos": [
-      { "image": "assets/publications/logo/arxiv-logo.svg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/arxiv-logo.svg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/ArXiv2026_DSP-Reg.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://arxiv.org/abs/2601.19394" },
-      { "text": "Code", "link": "#" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://arxiv.org/abs/2601.19394"
+      },
+      {
+        "text": "Code",
+        "link": "#"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "und"
   },
   {
     "title": "Shared Spatial Memory Through Predictive Coding",
@@ -199,15 +343,31 @@
     "venue": "arxiv",
     "year": "2025",
     "logos": [
-      { "image": "assets/publications/logo/arxiv-logo.svg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/arxiv-logo.svg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/ArXiv2025_SSM-PC.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://arxiv.org/abs/2511.04235" },
-      { "text": "Code", "link": "https://github.com/fangzr/SSM-PC" },
-      { "text": "Project Page", "link": "https://fangzr.github.io/SSM-PC/index.html" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://arxiv.org/abs/2511.04235"
+      },
+      {
+        "text": "Code",
+        "link": "https://github.com/fangzr/SSM-PC"
+      },
+      {
+        "text": "Project Page",
+        "link": "https://fangzr.github.io/SSM-PC/index.html"
+      }
+    ],
+    "category": "und"
   },
   {
     "title": "Neptune-X: Active X-to-Maritime Generation for Universal Maritime Object Detection",
@@ -221,15 +381,31 @@
     "year": "2025",
     "highlight": "(Spotlight, Top 3.5%)",
     "logos": [
-      { "image": "assets/publications/logo/neurips-logo.svg", "alt": "Venue" },
-      { "image": "assets/publications/papers/NeurIPS2025_Neptune-X/logo_Neptune-X.png", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/neurips-logo.svg",
+        "alt": "Venue"
+      },
+      {
+        "image": "assets/publications/papers/NeurIPS2025_Neptune-X/logo_Neptune-X.png",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/papers/NeurIPS2025_Neptune-X/abstract.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/d7b0baefb84b8ddf6fbf6ec0f5d4fda3-Abstract-Conference.html" },
-      { "text": "Code", "link": "https://github.com/gy65896/Neptune-X" },
-      { "text": "Project Page", "link": "https://gy65896.github.io/projects/NeurIPS2025_Neptune-X/index.html" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/d7b0baefb84b8ddf6fbf6ec0f5d4fda3-Abstract-Conference.html"
+      },
+      {
+        "text": "Code",
+        "link": "https://github.com/gy65896/Neptune-X"
+      },
+      {
+        "text": "Project Page",
+        "link": "https://gy65896.github.io/projects/NeurIPS2025_Neptune-X/index.html"
+      }
+    ],
+    "category": "gen"
   },
   {
     "title": "NWaaS: A Non-Intrusive and Privacy-Preserving Watermarking-as-a-Service System with Adaptive Resource Scheduling",
@@ -242,15 +418,31 @@
     "venue": "TDSC",
     "year": "2026",
     "logos": [
-      { "image": "assets/publications/logo/Ieee_blue.jpg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/Ieee_blue.jpg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/ArXiv2025_NWaaS.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://arxiv.org/abs/2507.18036" },
-      { "text": "Code", "link": "#" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://arxiv.org/abs/2507.18036"
+      },
+      {
+        "text": "Code",
+        "link": "#"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "und"
   },
   {
     "title": "Advanced Long-term Earth System Forecasting",
@@ -263,15 +455,31 @@
     "venue": "arxiv",
     "year": "2025",
     "logos": [
-      { "image": "assets/publications/logo/arxiv-logo.svg", "alt": "Venue" },
-      { "image": "assets/publications/coauthor/ArXiv2025_TritonCast4Earth-logo.jpg", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/arxiv-logo.svg",
+        "alt": "Venue"
+      },
+      {
+        "image": "assets/publications/coauthor/ArXiv2025_TritonCast4Earth-logo.jpg",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/ArXiv2025_TritonCast4Earth.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://arxiv.org/abs/2505.19432" },
-      { "text": "Code", "link": "https://github.com/Alexander-wu/TritonCast" },
-      { "text": "Project Page", "link": "https://tritoncast4earth.netlify.app" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://arxiv.org/abs/2505.19432"
+      },
+      {
+        "text": "Code",
+        "link": "https://github.com/Alexander-wu/TritonCast"
+      },
+      {
+        "text": "Project Page",
+        "link": "https://tritoncast4earth.netlify.app"
+      }
+    ],
+    "category": "und"
   },
   {
     "title": "Instruct2See: Learning to Remove Any Obstructions Across Distributions",
@@ -284,15 +492,31 @@
     "venue": "ICML 2025",
     "year": "2025",
     "logos": [
-      { "image": "assets/publications/logo/icml-logo.svg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/icml-logo.svg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/ICML2025_Instruct2See.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://proceedings.mlr.press/v267/li25s.html" },
-      { "text": "Code", "link": "#" },
-      { "text": "Project Page", "link": "https://jhscut.github.io/Instruct2See" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://proceedings.mlr.press/v267/li25s.html"
+      },
+      {
+        "text": "Code",
+        "link": "#"
+      },
+      {
+        "text": "Project Page",
+        "link": "https://jhscut.github.io/Instruct2See"
+      }
+    ],
+    "category": "pho"
   },
   {
     "title": "Task-oriented Communications for Visual Navigation with Edge-aerial Collaboration in Low Altitude Economy",
@@ -305,15 +529,31 @@
     "venue": "GLOBECOM 2025",
     "year": "2025",
     "logos": [
-      { "image": "assets/publications/logo/globecom-logo.png", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/globecom-logo.png",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/GLOBECOM2025_TOC.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://ieeexplore.ieee.org/abstract/document/11432022" },
-      { "text": "Code", "link": "https://github.com/fangzr/TOC-Edge-Aerial" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://ieeexplore.ieee.org/abstract/document/11432022"
+      },
+      {
+        "text": "Code",
+        "link": "https://github.com/fangzr/TOC-Edge-Aerial"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "und"
   },
   {
     "title": "Towards a Physical Imaging-driven Sparse Attention Dehazer for Internet of Things-aided Maritime Intelligent Transportation",
@@ -326,15 +566,31 @@
     "venue": "CAEE",
     "year": "2025",
     "logos": [
-      { "image": "assets/publications/logo/elsevier-non-solus.png", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/elsevier-non-solus.png",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/CAEE2025_PSDformer.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://www.sciencedirect.com/science/article/pii/S0045790625002009" },
-      { "text": "Code", "link": "#" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://www.sciencedirect.com/science/article/pii/S0045790625002009"
+      },
+      {
+        "text": "Code",
+        "link": "#"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "pho"
   },
   {
     "title": "FocalCount: Towards Class-count Imbalance in Class-agnostic Counting",
@@ -347,15 +603,31 @@
     "venue": "arxiv",
     "year": "2025",
     "logos": [
-      { "image": "assets/publications/logo/arxiv-logo.svg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/arxiv-logo.svg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/ArXiv2025_FocalCount.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://arxiv.org/abs/2502.10677" },
-      { "text": "Code", "link": "#" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://arxiv.org/abs/2502.10677"
+      },
+      {
+        "text": "Code",
+        "link": "#"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "und"
   },
   {
     "title": "Expanding Zero-shot Object Counting with Rich Prompts",
@@ -368,15 +640,31 @@
     "venue": "arxiv",
     "year": "2025",
     "logos": [
-      { "image": "assets/publications/logo/arxiv-logo.svg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/arxiv-logo.svg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/ArXiv2025_RichCount.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://arxiv.org/abs/2505.15398" },
-      { "text": "Code", "link": "#" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://arxiv.org/abs/2505.15398"
+      },
+      {
+        "text": "Code",
+        "link": "#"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "und"
   },
   {
     "title": "OneRestore: A Universal Restoration Framework for Composite Degradation",
@@ -389,15 +677,31 @@
     "venue": "ECCV 2024",
     "year": "2024",
     "logos": [
-      { "image": "assets/publications/logo/eccv-logo.svg", "alt": "Venue" },
-      { "image": "assets/publications/papers/ECCV2024_OneRestore/logo_onerestore.png", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/eccv-logo.svg",
+        "alt": "Venue"
+      },
+      {
+        "image": "assets/publications/papers/ECCV2024_OneRestore/logo_onerestore.png",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/papers/ECCV2024_OneRestore/abstract.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://link.springer.com/chapter/10.1007/978-3-031-72655-2_15" },
-      { "text": "Code", "link": "https://github.com/gy65896/OneRestore" },
-      { "text": "Project Page", "link": "https://gy65896.github.io/projects/ECCV2024_OneRestore/index.html" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://link.springer.com/chapter/10.1007/978-3-031-72655-2_15"
+      },
+      {
+        "text": "Code",
+        "link": "https://github.com/gy65896/OneRestore"
+      },
+      {
+        "text": "Project Page",
+        "link": "https://gy65896.github.io/projects/ECCV2024_OneRestore/index.html"
+      }
+    ],
+    "category": "pho"
   },
   {
     "title": "Zero-shot Object Counting with Good Exemplars",
@@ -410,15 +714,31 @@
     "venue": "ECCV 2024",
     "year": "2024",
     "logos": [
-      { "image": "assets/publications/logo/eccv-logo.svg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/eccv-logo.svg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/ECCV2024_VA-Count.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://link.springer.com/chapter/10.1007/978-3-031-72652-1_22" },
-      { "text": "Code", "link": "https://github.com/HopooLinZ/VA-Count" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://link.springer.com/chapter/10.1007/978-3-031-72652-1_22"
+      },
+      {
+        "text": "Code",
+        "link": "https://github.com/HopooLinZ/VA-Count"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "und"
   },
   {
     "title": "Real-time Multi-scene Visibility Enhancement for Promoting Navigational Safety of Vessels Under Complex Weather Conditions",
@@ -431,15 +751,31 @@
     "venue": "TITS",
     "year": "2024",
     "logos": [
-      { "image": "assets/publications/logo/Ieee_blue.jpg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/Ieee_blue.jpg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/TITS2024_ERANet.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://ieeexplore.ieee.org/abstract/document/10682473/" },
-      { "text": "Code", "link": "https://github.com/LouisYuxuLu/ERANet" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://ieeexplore.ieee.org/abstract/document/10682473/"
+      },
+      {
+        "text": "Code",
+        "link": "https://github.com/LouisYuxuLu/ERANet"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "pho"
   },
   {
     "title": "S3Net: Semi-self-supervised Neural Network for Visibility Enhancement of Speckled Images",
@@ -452,15 +788,31 @@
     "venue": "CAEE",
     "year": "2024",
     "logos": [
-      { "image": "assets/publications/logo/elsevier-non-solus.png", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/elsevier-non-solus.png",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/CAEE2024_S3Net.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://www.sciencedirect.com/science/article/pii/S004579062400291X" },
-      { "text": "Code", "link": "#" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://www.sciencedirect.com/science/article/pii/S004579062400291X"
+      },
+      {
+        "text": "Code",
+        "link": "#"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "pho"
   },
   {
     "title": "MvKSR: Multi-view Knowledge-guided Scene Recovery for Hazy and Rainy Degradation",
@@ -473,15 +825,31 @@
     "venue": "TIM",
     "year": "2024",
     "logos": [
-      { "image": "assets/publications/logo/Ieee_blue.jpg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/Ieee_blue.jpg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/TIM2024_MvKSR.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://ieeexplore.ieee.org/abstract/document/10598186" },
-      { "text": "Code", "link": "https://github.com/LouisYuxuLu/MvKSR" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://ieeexplore.ieee.org/abstract/document/10598186"
+      },
+      {
+        "text": "Code",
+        "link": "https://github.com/LouisYuxuLu/MvKSR"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "pho"
   },
   {
     "title": "AoSRNet: All-in-One Scene Recovery Networks via Multi-knowledge Integration",
@@ -494,15 +862,31 @@
     "venue": "KBS",
     "year": "2024",
     "logos": [
-      { "image": "assets/publications/logo/elsevier-non-solus.png", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/elsevier-non-solus.png",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/KBS2024_AoSRNet.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://www.sciencedirect.com/science/article/pii/S0950705124004209" },
-      { "text": "Code", "link": "https://github.com/LouisYuxuLu/AoSRNet" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://www.sciencedirect.com/science/article/pii/S0950705124004209"
+      },
+      {
+        "text": "Code",
+        "link": "https://github.com/LouisYuxuLu/AoSRNet"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "pho"
   },
   {
     "title": "Double Domain Guided Real-time Low-light Image Enhancement for Ultra-high-definition Transportation Surveillance",
@@ -515,15 +899,31 @@
     "venue": "TITS",
     "year": "2024",
     "logos": [
-      { "image": "assets/publications/logo/Ieee_blue.jpg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/Ieee_blue.jpg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/TITS2024_DDNet.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://ieeexplore.ieee.org/abstract/document/10423894" },
-      { "text": "Code", "link": "https://github.com/QuJX/DDNet" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://ieeexplore.ieee.org/abstract/document/10423894"
+      },
+      {
+        "text": "Code",
+        "link": "https://github.com/QuJX/DDNet"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "pho"
   },
   {
     "title": "AiOENet: All-in-one Low-visibility Enhancement to Improve Visual Perception for Intelligent Marine Vehicles Under Severe Weather Conditions",
@@ -536,15 +936,31 @@
     "venue": "TIV",
     "year": "2023",
     "logos": [
-      { "image": "assets/publications/logo/Ieee_blue.jpg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/Ieee_blue.jpg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/TIV2024_AiOENet.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://ieeexplore.ieee.org/abstract/document/10375786" },
-      { "text": "Code", "link": "https://github.com/LouisYuxuLu/AiOENet" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://ieeexplore.ieee.org/abstract/document/10375786"
+      },
+      {
+        "text": "Code",
+        "link": "https://github.com/LouisYuxuLu/AiOENet"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "pho"
   },
   {
     "title": "Multi-task Learning-enabled Automatic Vessel Draft Reading for Intelligent Maritime Surveillance",
@@ -555,17 +971,33 @@
     "showOnHomepage": false,
     "featuredOrder": 27,
     "venue": "TITS",
-      "year": "2023",
+    "year": "2023",
     "logos": [
-      { "image": "assets/publications/logo/Ieee_blue.jpg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/Ieee_blue.jpg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/TITS2023_MLAV.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://ieeexplore.ieee.org/abstract/document/10311073" },
-      { "text": "Code", "link": "#" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://ieeexplore.ieee.org/abstract/document/10311073"
+      },
+      {
+        "text": "Code",
+        "link": "#"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "und"
   },
   {
     "title": "Haze Visibility Enhancement for Promoting Traffic Situational Awareness in Vision-enabled Intelligent Transportation",
@@ -578,15 +1010,31 @@
     "venue": "TVT",
     "year": "2023",
     "logos": [
-      { "image": "assets/publications/logo/Ieee_blue.jpg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/Ieee_blue.jpg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/TVT2023_DADFNet+.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://ieeexplore.ieee.org/abstract/document/10192090" },
-      { "text": "Code", "link": "https://github.com/gy65896/DADFNet_plus" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://ieeexplore.ieee.org/abstract/document/10192090"
+      },
+      {
+        "text": "Code",
+        "link": "https://github.com/gy65896/DADFNet_plus"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "pho"
   },
   {
     "title": "Asynchronous Trajectory Matching-based Multimodal Maritime Data Fusion for Vessel Traffic Surveillance in Inland Waterways",
@@ -599,15 +1047,31 @@
     "venue": "TITS",
     "year": "2023",
     "logos": [
-      { "image": "assets/publications/logo/Ieee_blue.jpg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/Ieee_blue.jpg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/papers/TITS2023_DeepSORVF/method.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://ieeexplore.ieee.org/abstract/document/10159572" },
-      { "text": "Code", "link": "https://github.com/gy65896/DeepSORVF" },
-      { "text": "Project Page", "link": "https://gy65896.github.io/projects/TITS2023_DeepSORVF/index.html" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://ieeexplore.ieee.org/abstract/document/10159572"
+      },
+      {
+        "text": "Code",
+        "link": "https://github.com/gy65896/DeepSORVF"
+      },
+      {
+        "text": "Project Page",
+        "link": "https://gy65896.github.io/projects/TITS2023_DeepSORVF/index.html"
+      }
+    ],
+    "category": "und"
   },
   {
     "title": "Improving Maritime Traffic Surveillance in Inland Waterways using the Robust Fusion of AIS and Visual Data",
@@ -620,15 +1084,31 @@
     "venue": "OE",
     "year": "2023",
     "logos": [
-      { "image": "assets/publications/logo/elsevier-non-solus.png", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/elsevier-non-solus.png",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/OE2023_AISVF.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://www.sciencedirect.com/science/article/pii/S0029801823005826" },
-      { "text": "Code", "link": "https://github.com/QuJX/AIS-Visual-Fusion" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://www.sciencedirect.com/science/article/pii/S0029801823005826"
+      },
+      {
+        "text": "Code",
+        "link": "https://github.com/QuJX/AIS-Visual-Fusion"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "und"
   },
   {
     "title": "DADFNet: Dual Attention and Dual Frequency-guided Dehazing Network for Video-empowered Intelligent Transportation",
@@ -642,15 +1122,31 @@
     "highlight": "(Best Paper Award)",
     "year": "2023",
     "logos": [
-      { "image": "assets/publications/logo/aaai-logo.jpg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/aaai-logo.jpg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/AAAIW2023_DADFNet.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://arxiv.org/abs/2304.09588" },
-      { "text": "Code", "link": "https://github.com/gy65896/DADFNet" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://arxiv.org/abs/2304.09588"
+      },
+      {
+        "text": "Code",
+        "link": "https://github.com/gy65896/DADFNet"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "pho"
   },
   {
     "title": "Blind Image Despeckling Using Multi-scale Attention-guided Neural Network",
@@ -663,15 +1159,31 @@
     "venue": "TAI",
     "year": "2023",
     "logos": [
-      { "image": "assets/publications/logo/Ieee_blue.jpg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/Ieee_blue.jpg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/TAI2023_MSANN.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://ieeexplore.ieee.org/abstract/document/10012299" },
-      { "text": "Code", "link": "https://github.com/gy65896/MSANN" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://ieeexplore.ieee.org/abstract/document/10012299"
+      },
+      {
+        "text": "Code",
+        "link": "https://github.com/gy65896/MSANN"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "pho"
   },
   {
     "title": "NTIRE 2023 HR Nonhomogeneous Dehazing Challenge Report",
@@ -684,15 +1196,31 @@
     "venue": "CVPRW",
     "year": "2023",
     "logos": [
-      { "image": "assets/publications/logo/cvpr2023_logo.svg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/cvpr2023_logo.svg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/CVPRW2023_Report.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://openaccess.thecvf.com/content/CVPR2023W/NTIRE/html/Ancuti_NTIRE_2023_HR_NonHomogeneous_Dehazing_Challenge_Report_CVPRW_2023_paper.html" },
-      { "text": "Code", "link": "#" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://openaccess.thecvf.com/content/CVPR2023W/NTIRE/html/Ancuti_NTIRE_2023_HR_NonHomogeneous_Dehazing_Challenge_Report_CVPRW_2023_paper.html"
+      },
+      {
+        "text": "Code",
+        "link": "#"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "pho"
   },
   {
     "title": "SCANet: Self-paced Semi-curricular Attention Network for Non-homogeneous Image Dehazing",
@@ -705,15 +1233,31 @@
     "venue": "CVPRW",
     "year": "2023",
     "logos": [
-      { "image": "assets/publications/logo/cvpr2023_logo.svg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/cvpr2023_logo.svg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/CVPRW2023_SCANet.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://openaccess.thecvf.com/content/CVPR2023W/NTIRE/html/Guo_SCANet_Self-Paced_Semi-Curricular_Attention_Network_for_Non-Homogeneous_Image_Dehazing_CVPRW_2023_paper.html" },
-      { "text": "Code", "link": "https://github.com/gy65896/SCANet" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://openaccess.thecvf.com/content/CVPR2023W/NTIRE/html/Guo_SCANet_Self-Paced_Semi-Curricular_Attention_Network_for_Non-Homogeneous_Image_Dehazing_CVPRW_2023_paper.html"
+      },
+      {
+        "text": "Code",
+        "link": "https://github.com/gy65896/SCANet"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "pho"
   },
   {
     "title": "Rep-Enhancer: Re-parameterizing Neural Network for Real-time Low-light Enhancement in Visual Maritime Surveillance",
@@ -726,15 +1270,31 @@
     "venue": "EUC",
     "year": "2022",
     "logos": [
-      { "image": "assets/publications/logo/Ieee_blue.jpg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/Ieee_blue.jpg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/EUC2022_Re-Enhancer.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://ieeexplore.ieee.org/abstract/document/10086351" },
-      { "text": "Code", "link": "#" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://ieeexplore.ieee.org/abstract/document/10086351"
+      },
+      {
+        "text": "Code",
+        "link": "#"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "pho"
   },
   {
     "title": "MDSFE: Multi-scale Deep Stacking Fusion Enhancer Network for Visual Data Enhancement",
@@ -747,15 +1307,31 @@
     "venue": "TIM",
     "year": "2022",
     "logos": [
-      { "image": "assets/publications/logo/Ieee_blue.jpg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/Ieee_blue.jpg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/TIM2022_MDSFE.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://ieeexplore.ieee.org/abstract/document/9953166" },
-      { "text": "Code", "link": "#" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://ieeexplore.ieee.org/abstract/document/9953166"
+      },
+      {
+        "text": "Code",
+        "link": "#"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "pho"
   },
   {
     "title": "Intelligent Maritime Surveillance Framework Driven by Fusion of Camera-based Vessel Detection and AIS Data",
@@ -768,15 +1344,31 @@
     "venue": "ITSC",
     "year": "2022",
     "logos": [
-      { "image": "assets/publications/logo/Ieee_blue.jpg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/Ieee_blue.jpg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/ITSC2022_Fusion.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://ieeexplore.ieee.org/abstract/document/9921786" },
-      { "text": "Code", "link": "#" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://ieeexplore.ieee.org/abstract/document/9921786"
+      },
+      {
+        "text": "Code",
+        "link": "#"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "und"
   },
   {
     "title": "Fast Deep Multi-patch Progressive Network for Low-light Image Enhancement in Intelligent Transportation Systems",
@@ -789,15 +1381,31 @@
     "venue": "ITSC",
     "year": "2022",
     "logos": [
-      { "image": "assets/publications/logo/Ieee_blue.jpg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/Ieee_blue.jpg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/ITSC2022_LLE.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://ieeexplore.ieee.org/abstract/document/9921977" },
-      { "text": "Code", "link": "#" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://ieeexplore.ieee.org/abstract/document/9921977"
+      },
+      {
+        "text": "Code",
+        "link": "#"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "pho"
   },
   {
     "title": "Attention-guided Lightweight Generative Adversarial Network for Low-light Image Enhancement in Maritime Video Surveillance",
@@ -810,15 +1418,31 @@
     "venue": "JON",
     "year": "2022",
     "logos": [
-      { "image": "assets/publications/logo/jon.png", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/jon.png",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/JON2022_LLE.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://www.cambridge.org/core/journals/journal-of-navigation/article/attentionguided-lightweight-generative-adversarial-network-for-lowlight-image-enhancement-in-maritime-video-surveillance/03A34F1A428270E1DAFAFD2BF0D14D0F" },
-      { "text": "Code", "link": "#" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://www.cambridge.org/core/journals/journal-of-navigation/article/attentionguided-lightweight-generative-adversarial-network-for-lowlight-image-enhancement-in-maritime-video-surveillance/03A34F1A428270E1DAFAFD2BF0D14D0F"
+      },
+      {
+        "text": "Code",
+        "link": "#"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "pho"
   },
   {
     "title": "GradDT: Gradient-guided Despeckling Transformer for Industrial Imaging Sensors",
@@ -831,15 +1455,31 @@
     "venue": "TII",
     "year": "2022",
     "logos": [
-      { "image": "assets/publications/logo/Ieee_blue.jpg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/Ieee_blue.jpg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/TII2022_GradDT.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://ieeexplore.ieee.org/abstract/document/9858613" },
-      { "text": "Code", "link": "https://github.com/LouisYuxuLu/GradDT" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://ieeexplore.ieee.org/abstract/document/9858613"
+      },
+      {
+        "text": "Code",
+        "link": "https://github.com/LouisYuxuLu/GradDT"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "pho"
   },
   {
     "title": "Deep Network-enabled Haze Visibility Enhancement for Visual IoT-driven Intelligent Transportation Systems",
@@ -852,15 +1492,31 @@
     "venue": "TII",
     "year": "2022",
     "logos": [
-      { "image": "assets/publications/logo/Ieee_blue.jpg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/Ieee_blue.jpg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/TII2022_TSDNet.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://ieeexplore.ieee.org/abstract/document/9764372" },
-      { "text": "Code", "link": "https://github.com/gy65896/TSDNet" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://ieeexplore.ieee.org/abstract/document/9764372"
+      },
+      {
+        "text": "Code",
+        "link": "https://github.com/gy65896/TSDNet"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "pho"
   },
   {
     "title": "MTRBNet: Multi-branch Topology Residual Block-based Network for Low-light Enhancement",
@@ -873,15 +1529,31 @@
     "venue": "SPL",
     "year": "2022",
     "logos": [
-      { "image": "assets/publications/logo/Ieee_blue.jpg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/Ieee_blue.jpg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/SPL2022_MTRBNet.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://ieeexplore.ieee.org/abstract/document/9741357" },
-      { "text": "Code", "link": "https://github.com/LouisYuxuLu/MTRBNet" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://ieeexplore.ieee.org/abstract/document/9741357"
+      },
+      {
+        "text": "Code",
+        "link": "https://github.com/LouisYuxuLu/MTRBNet"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "pho"
   },
   {
     "title": "Intelligent Edge-enabled Efficient Multi-source Data Fusion for Autonomous Surface Vehicles in Maritime Internet of Things",
@@ -894,15 +1566,31 @@
     "venue": "TGCN",
     "year": "2022",
     "logos": [
-      { "image": "assets/publications/logo/Ieee_blue.jpg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/Ieee_blue.jpg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/TGCN2022_ShipF.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://ieeexplore.ieee.org/abstract/document/9731523" },
-      { "text": "Code", "link": "#" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://ieeexplore.ieee.org/abstract/document/9731523"
+      },
+      {
+        "text": "Code",
+        "link": "#"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "und"
   },
   {
     "title": "Lightweight Deep Network-enabled Real-time Low-visibility Enhancement for Promoting Vessel Detection in Maritime Video Surveillance",
@@ -915,15 +1603,31 @@
     "venue": "JON",
     "year": "2022",
     "logos": [
-      { "image": "assets/publications/logo/jon.png", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/jon.png",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/JON2022_LVENet.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://www.cambridge.org/core/journals/journal-of-navigation/article/lightweight-deep-networkenabled-realtime-lowvisibility-enhancement-for-promoting-vessel-detection-in-maritime-video-surveillance/BB396AE954852926137B71B751CEA310" },
-      { "text": "Code", "link": "https://github.com/gy65896/LVENet" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://www.cambridge.org/core/journals/journal-of-navigation/article/lightweight-deep-networkenabled-realtime-lowvisibility-enhancement-for-promoting-vessel-detection-in-maritime-video-surveillance/BB396AE954852926137B71B751CEA310"
+      },
+      {
+        "text": "Code",
+        "link": "https://github.com/gy65896/LVENet"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "pho"
   },
   {
     "title": "Towards Low-visibility Enhancement in Maritime Video Surveillance: An Efficient and Effective Multi-deep Neural Network",
@@ -936,15 +1640,31 @@
     "venue": "ITSC",
     "year": "2021",
     "logos": [
-      { "image": "assets/publications/logo/Ieee_blue.jpg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/Ieee_blue.jpg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/ITSC2021_EEMNN.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://ieeexplore.ieee.org/abstract/document/9564669" },
-      { "text": "Code", "link": "#" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://ieeexplore.ieee.org/abstract/document/9564669"
+      },
+      {
+        "text": "Code",
+        "link": "#"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "pho"
   },
   {
     "title": "Heterogeneous Twin Dehazing Network for Visibility Enhancement in Maritime Video Surveillance",
@@ -957,15 +1677,31 @@
     "venue": "ITSC",
     "year": "2021",
     "logos": [
-      { "image": "assets/publications/logo/Ieee_blue.jpg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/Ieee_blue.jpg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/ITSC2021_HTDNet.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://ieeexplore.ieee.org/abstract/document/9564887" },
-      { "text": "Code", "link": "https://github.com/gy65896/HTDNet" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://ieeexplore.ieee.org/abstract/document/9564887"
+      },
+      {
+        "text": "Code",
+        "link": "https://github.com/gy65896/HTDNet"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "pho"
   },
   {
     "title": "Intelligent Vision-enabled Detection of Water-surface Targets for Video Surveillance in Maritime Transportation",
@@ -978,15 +1714,31 @@
     "venue": "JAT",
     "year": "2021",
     "logos": [
-      { "image": "assets/publications/logo/Wiley_logo.svg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/Wiley_logo.svg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/JAT2021_Det.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://onlinelibrary.wiley.com/doi/full/10.1155/2021/9470895" },
-      { "text": "Code", "link": "#" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://onlinelibrary.wiley.com/doi/full/10.1155/2021/9470895"
+      },
+      {
+        "text": "Code",
+        "link": "#"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "und"
   },
   {
     "title": "CNN-enabled Visibility Enhancement Framework for Vessel Detection under Haze Environment",
@@ -999,15 +1751,31 @@
     "venue": "JAT",
     "year": "2021",
     "logos": [
-      { "image": "assets/publications/logo/Wiley_logo.svg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/Wiley_logo.svg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/JAT2021_CNN.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://onlinelibrary.wiley.com/doi/full/10.1155/2021/5598390" },
-      { "text": "Code", "link": "#" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://onlinelibrary.wiley.com/doi/full/10.1155/2021/5598390"
+      },
+      {
+        "text": "Code",
+        "link": "#"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "pho"
   },
   {
     "title": "Low-light Image Enhancement with Regularized Illumination Optimization and Deep Noise Suppression",
@@ -1020,15 +1788,31 @@
     "venue": "Access",
     "year": "2020",
     "logos": [
-      { "image": "assets/publications/logo/Ieee_blue.jpg", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/Ieee_blue.jpg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/Access2020_LLE.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://ieeexplore.ieee.org/abstract/document/9163095" },
-      { "text": "Code", "link": "https://github.com/gy65896/Enhancement-Access" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://ieeexplore.ieee.org/abstract/document/9163095"
+      },
+      {
+        "text": "Code",
+        "link": "https://github.com/gy65896/Enhancement-Access"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "pho"
   },
   {
     "title": "Low-light Image Enhancement with Deep Blind Denoising",
@@ -1041,14 +1825,30 @@
     "venue": "ICMLC",
     "year": "2020",
     "logos": [
-      { "image": "assets/publications/logo/acm_logo.png", "alt": "Venue" },
-      { "image": "", "alt": "Method" }
+      {
+        "image": "assets/publications/logo/acm_logo.png",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
     ],
     "thumbnail": "assets/publications/coauthor/ICMLC2020_LLE.jpg",
     "tags": [
-      { "text": "Paper", "link": "https://dl.acm.org/doi/abs/10.1145/3383972.3384022" },
-      { "text": "Code", "link": "#" },
-      { "text": "Project Page", "link": "#" }
-    ]
+      {
+        "text": "Paper",
+        "link": "https://dl.acm.org/doi/abs/10.1145/3383972.3384022"
+      },
+      {
+        "text": "Code",
+        "link": "#"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "pho"
   }
 ]

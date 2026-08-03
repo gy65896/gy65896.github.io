@@ -9,6 +9,7 @@ document.addEventListener('DOMContentLoaded', function() {
     setupNavHighlight();
     makeAllLinksOpenInNewTab();
     setupLinkObserver();
+    renderStaticCategoryBadges();
 
     loadNews();
     loadHonors();
@@ -16,6 +17,27 @@ document.addEventListener('DOMContentLoaded', function() {
 });
 
 const WHITE_THUMBNAIL_DATA_URI = `data:image/svg+xml;charset=utf-8,${encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450"><rect width="100%" height="100%" fill="white"/></svg>')}`;
+const PUBLICATION_CATEGORY_OVERRIDES = {};
+const PUBLICATION_CATEGORY_META = {
+    und: {
+        label: 'UND',
+        fullLabel: 'Visual Understanding',
+        tagClass: 'pub-category-und',
+        inlineStyle: 'background-color:#dbeafe;color:#0369a1;'
+    },
+    gen: {
+        label: 'GEN',
+        fullLabel: 'Visual Generation',
+        tagClass: 'pub-category-gen',
+        inlineStyle: 'background-color:#ede9fe;color:#6d28d9;'
+    },
+    pho: {
+        label: 'PHO',
+        fullLabel: 'Computational Photography',
+        tagClass: 'pub-category-pho',
+        inlineStyle: 'background-color:#d1fae5;color:#047857;'
+    }
+};
 
 function setupMobileMenu() {
     const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
@@ -33,6 +55,18 @@ function setupMobileMenu() {
         link.addEventListener('click', () => {
             mobileMenu.classList.add('hidden');
         });
+    });
+}
+
+function renderStaticCategoryBadges() {
+    document.querySelectorAll('[data-category-badge]').forEach(node => {
+        const category = String(node.getAttribute('data-category-badge') || '').toLowerCase();
+        const tag = createPublicationCategoryTag(category);
+        if (!tag) {
+            return;
+        }
+
+        node.replaceWith(tag);
     });
 }
 
@@ -192,7 +226,12 @@ function renderAllPublicationsPage(container, publications) {
     const filter = getPublicationFilter();
     const filterIndicator = document.getElementById('filter-indicator');
 
-    let filtered = publications.slice();
+    const categorizedPublications = publications.map(pub => ({
+        ...pub,
+        category: inferPublicationCategory(pub)
+    }));
+
+    let filtered = categorizedPublications.slice();
 
     if (filter === 'first-author') {
         filtered = filtered.filter(pub => pub.isFirstAuthor === true);
@@ -204,11 +243,18 @@ function renderAllPublicationsPage(container, publications) {
         if (filterIndicator) {
             filterIndicator.textContent = '(Accepted)';
         }
+    } else if (isResearchCategoryFilter(filter)) {
+        filtered = filtered.filter(pub => pub.category === filter);
+        if (filterIndicator) {
+            const meta = getPublicationCategoryMeta(filter);
+            filterIndicator.textContent = `(${meta.label}: ${meta.fullLabel})`;
+        }
     } else if (filterIndicator) {
         filterIndicator.textContent = '';
     }
 
     updateFilterButtons(filter);
+    setupPublicationKeyboardShortcuts();
     renderAllPublications(container, filtered);
 }
 
@@ -272,6 +318,7 @@ function createPublicationItem(pub) {
     title.className = 'pub-title-text';
     title.textContent = pub.displayTitle || pub.title || 'Untitled Publication';
     line1.appendChild(title);
+
     content.appendChild(line1);
 
     const line2 = document.createElement('div');
@@ -342,6 +389,11 @@ function createPublicationItem(pub) {
 
             line4.appendChild(button);
         });
+
+        const categoryTag = createPublicationCategoryTag(pub.category);
+        if (categoryTag) {
+            line4.appendChild(categoryTag);
+        }
 
         if (line4.children.length > 0) {
             content.appendChild(line4);
@@ -599,6 +651,11 @@ function updateFilterButtons(filter) {
         if (element) {
             element.classList.add('active');
         }
+    } else if (isResearchCategoryFilter(filter)) {
+        const element = document.getElementById(`filter-${filter}`);
+        if (element) {
+            element.classList.add('active');
+        }
     } else {
         const element = document.getElementById('filter-all');
         if (element) {
@@ -622,6 +679,121 @@ function getHighlightBadge(highlightText) {
         return 'Best Paper Award';
     }
     return '';
+}
+
+function inferPublicationCategory(pub) {
+    const explicitCategory = String((pub && pub.category) || '').toLowerCase();
+    if (isResearchCategoryFilter(explicitCategory)) {
+        return explicitCategory;
+    }
+
+    const title = String((pub && (pub.displayTitle || pub.title)) || '').trim();
+    const override = PUBLICATION_CATEGORY_OVERRIDES[title];
+    if (override) {
+        return override;
+    }
+
+    const normalizedTitle = title.toLowerCase();
+
+    if (/(generation|generate|synthesis|editing|crafter)/.test(normalizedTitle)) {
+        return 'gen';
+    }
+
+    if (/(restoration|dehazing|dehazer|despeckling|enhancement|enhancer|low-light|low visibility|low-visibility|scene recovery|hazy|rainy|obstructions|visibility|image restoration|despeckl|degradation)/.test(normalizedTitle)) {
+        return 'pho';
+    }
+
+    return 'und';
+}
+
+function getPublicationCategoryMeta(category) {
+    return PUBLICATION_CATEGORY_META[category] || PUBLICATION_CATEGORY_META.und;
+}
+
+function isResearchCategoryFilter(filter) {
+    return Object.prototype.hasOwnProperty.call(PUBLICATION_CATEGORY_META, filter);
+}
+
+function createPublicationCategoryTag(category) {
+    if (!isResearchCategoryFilter(category)) {
+        return null;
+    }
+
+    const meta = getPublicationCategoryMeta(category);
+    const tag = document.createElement('span');
+    tag.className = `pub-category-tag ${meta.tagClass}`;
+    tag.title = meta.fullLabel;
+    tag.style.cssText = getPublicationCategoryInlineStyle(meta);
+
+    const text = document.createElement('span');
+    text.textContent = meta.label;
+    tag.appendChild(text);
+    return tag;
+}
+
+function getPublicationCategoryInlineStyle(meta) {
+    return [
+        'display:inline-flex',
+        'align-items:center',
+        'justify-content:center',
+        'height:1.3rem',
+        'min-width:3.15rem',
+        'padding:0 0.7rem',
+        'border-radius:9999px',
+        'box-sizing:border-box',
+        'line-height:1',
+        meta && meta.inlineStyle ? meta.inlineStyle : ''
+    ].join(';');
+}
+
+function setupPublicationKeyboardShortcuts() {
+    if (window.__publicationShortcutsBound) {
+        return;
+    }
+
+    if (!document.getElementById('all-publications-container')) {
+        return;
+    }
+
+    window.__publicationShortcutsBound = true;
+    document.addEventListener('keydown', event => {
+        if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.altKey) {
+            return;
+        }
+
+        const target = event.target;
+        const tagName = target && target.tagName ? target.tagName.toLowerCase() : '';
+        const isEditable = target && (target.isContentEditable || tagName === 'input' || tagName === 'textarea' || tagName === 'select');
+        if (isEditable) {
+            return;
+        }
+
+        const key = String(event.key || '').toLowerCase();
+        const shortcutMap = {
+            a: 'all',
+            u: 'und',
+            g: 'gen',
+            p: 'pho'
+        };
+
+        const nextFilter = shortcutMap[key];
+        if (!nextFilter) {
+            return;
+        }
+
+        event.preventDefault();
+        navigateToPublicationFilter(nextFilter);
+    });
+}
+
+function navigateToPublicationFilter(filter) {
+    const url = new URL(window.location.href);
+    if (filter === 'all') {
+        url.searchParams.delete('filter');
+    } else {
+        url.searchParams.set('filter', filter);
+    }
+    window.location.href = url.toString();
 }
 
 function getPreferredThumbnail(thumbnailPath, demoPath) {
