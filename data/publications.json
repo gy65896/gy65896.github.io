@@ -77,15 +77,15 @@
     "title": "FRUC: Feedforward Dynamic Scene Reconstruction from Uncalibrated Collaborative Driving Views",
     "displayTitle": "FRUC: Feedforward Dynamic Scene Reconstruction from Uncalibrated Collaborative Driving Views",
     "authors": "Yihang Tao, <strong>Yu Guo</strong>, Zhengru Fang, Haonan An, Yuguang Fang",
-    "type": "preprint",
+    "type": "accepted",
     "isFirstAuthor": false,
     "showOnHomepage": true,
     "featuredOrder": 3,
-    "venue": "arxiv",
+    "venue": "NeurIPS 2026",
     "year": "2026",
     "logos": [
       {
-        "image": "assets/publications/logo/arxiv-logo.svg",
+        "image": "assets/publications/logo/neurips-logo.svg",
         "alt": "Venue"
       },
       {
