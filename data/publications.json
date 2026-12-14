@@ -114,15 +114,15 @@
     "title": "V2XCrafter: Learning to Generate Driving Scene Across Agents",
     "displayTitle": "V2XCrafter: Learning to Generate Driving Scene Across Agents",
     "authors": "Yihang Tao<sup>&dagger;</sup>, <strong>Yu Guo</strong><sup>&dagger;</sup>, Senkang Hu, Yanan Ma, Zihan Fang, Sam Kwong, Yuguang Fang",
-    "type": "preprint",
+    "type": "accepted",
     "isFirstAuthor": true,
     "showOnHomepage": true,
     "featuredOrder": 4,
-    "venue": "arxiv",
-    "year": "2026",
+    "venue": "AAAI 2027",
+    "year": "2027",
     "logos": [
       {
-        "image": "assets/publications/logo/arxiv-logo.svg",
+        "image": "assets/publications/logo/aaai-logo.jpg",
         "alt": "Venue"
       },
       {
@@ -146,6 +146,80 @@
       }
     ],
     "category": "gen"
+  },
+  {
+    "title": "Hindsight Forcing: Learning Better History from the Future in Autoregressive Video Diffusion",
+    "displayTitle": "Hindsight Forcing: Learning Better History from the Future in Autoregressive Video Diffusion",
+    "authors": "Haonan An, Yihang Tao, <strong>Yu Guo</strong>, Renlong Chen, Jiasheng Zhang, Yuguang Fang",
+    "type": "preprint",
+    "isFirstAuthor": false,
+    "showOnHomepage": false,
+    "featuredOrder": 0,
+    "venue": "arxiv",
+    "year": "2026",
+    "logos": [
+      {
+        "image": "assets/publications/logo/arxiv-logo.svg",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
+    ],
+    "thumbnail": "assets/publications/coauthor/2026_HindsightForcing.svg",
+    "tags": [
+      {
+        "text": "Paper",
+        "link": "https://arxiv.org/abs/2611.27074"
+      },
+      {
+        "text": "Code",
+        "link": "https://github.com/haonanAN309/Hindsight-Forcing"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "gen"
+  },
+  {
+    "title": "AI Glasses as Lifelong Assistants: First-Person Sensing, Memory, and Self-Evolution",
+    "displayTitle": "AI Glasses as Lifelong Assistants: First-Person Sensing, Memory, and Self-Evolution",
+    "authors": "Zhengru Fang, Senkang Hu, Yaoyu Zhu, Zehao Liu, Chenxi Li, Xizhi Wang, Ming Yu Tsoi, Yufan Zhuang, Junlong Li, <strong>Yu Guo</strong>, Enqi Zhao, Xuanrui Zhu, Yuguang Fang, Jun Zhang",
+    "type": "preprint",
+    "isFirstAuthor": false,
+    "showOnHomepage": false,
+    "featuredOrder": 0.5,
+    "venue": "Preprints.org",
+    "year": "2026",
+    "logos": [
+      {
+        "image": "",
+        "alt": "Venue"
+      },
+      {
+        "image": "",
+        "alt": "Method"
+      }
+    ],
+    "thumbnail": "assets/publications/coauthor/Preprint2026_AIGlasses.png",
+    "tags": [
+      {
+        "text": "Paper",
+        "link": "https://www.preprints.org/manuscript/202612.0455"
+      },
+      {
+        "text": "Code",
+        "link": "#"
+      },
+      {
+        "text": "Project Page",
+        "link": "#"
+      }
+    ],
+    "category": "und"
   },
   {
     "title": "CXR-ContraBench: Benchmarking Negated-Option Attraction in Medical VLMs",
