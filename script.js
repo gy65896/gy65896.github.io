@@ -194,8 +194,8 @@ function loadPublications() {
         .then(publications => {
             if (featuredContainer) {
                 const featured = publications
-                    .filter(pub => pub.showOnHomepage)
-                    .sort(compareFeaturedPublications);
+                    .filter(pub => pub.showOnHomepage && pub.type === 'accepted')
+                    .sort(compareAllPublications);
                 renderFeaturedPublications(featuredContainer, featured);
             }
 
@@ -590,15 +590,6 @@ function renderHonorsItems(honorsData, container) {
         honorElement.appendChild(contentElement);
         container.appendChild(honorElement);
     });
-}
-
-function compareFeaturedPublications(a, b) {
-    const orderA = a.featuredOrder ?? Number.MAX_SAFE_INTEGER;
-    const orderB = b.featuredOrder ?? Number.MAX_SAFE_INTEGER;
-    if (orderA !== orderB) {
-        return orderA - orderB;
-    }
-    return compareAllPublications(a, b);
 }
 
 function compareAllPublications(a, b) {
